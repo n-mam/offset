@@ -39,6 +39,9 @@ Rectangle {
                 name: "vtk.png"
             }
             ListElement {
+                name: "network.png"
+            }
+            ListElement {
                 name: "log.png"
             }
         }

@@ -23,6 +23,7 @@
     <file>delegates/RowDelegate.qml</file>
     <file>components/CompareFile.qml</file>
     <file>screens/CameraSettings.qml</file>
+    <file>screens/Network.qml</file>
     <file>components/StackScreen.qml</file>
     <file>components/ShapeSelector.qml</file>
     <file>components/LocalListView.qml</file>

@@ -45,6 +45,8 @@ target_sources(offset PRIVATE ${QT_RESOURCES}
 
 if(WIN32)
     target_sources(offset PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/assets/resource.rc)
+    target_sources(offset PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/models/fxc/MountModel.cpp)
+    target_sources(offset PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/models/fxc/NetworkModel.cpp)
     target_sources(offset PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/models/fxc/DiskListModel.cpp)
 endif(WIN32)
 

@@ -56,6 +56,7 @@ ApplicationWindow {
                 Compare {}
                 Floor {}
                 Visualizer {}
+                Network {}
                 Trace {}
             }
         }

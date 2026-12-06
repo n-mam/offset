@@ -1,0 +1,10 @@
+TARGETNAME=km
+TARGETTYPE=DRIVER
+
+MSC_WARNING_LEVEL=/W4 /WX
+
+TARGETLIBS=$(TARGETLIBS) \
+           $(DDK_LIB_PATH)\wdmsec.lib
+
+SOURCES=km.c csq.c km.rc
+
