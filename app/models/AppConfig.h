@@ -3,7 +3,7 @@
 
 #include <QObject>
 
-class AppConfig :public QObject {
+class AppConfig : public QObject {
     Q_OBJECT
     public:
     AppConfig() = default;

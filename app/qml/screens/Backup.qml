@@ -217,15 +217,8 @@ Rectangle {
                             id: mountButton
                             text: "Mount"
                             Layout.alignment: Qt.AlignHCenter
-                            enabled: partitionField.acceptableInput
-                                     && sizeField.acceptableInput
                             onClicked: {
-                                if (partitionField.text.trim().length === 0)
-                                    return
-                                if (sizeField.text.trim().length === 0)
-                                    return
-                                recoverManager.imageFile = source.text.trim()
-                                recoverManager.mount()
+                                diskListModel.mountVirtualDisk()
                             }
                         }
                     }

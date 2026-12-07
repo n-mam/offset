@@ -155,7 +155,7 @@ void DiskListModel::recoverVirtualDisk(QString image, QString volume) {
     m_futures.push_back(std::async(std::launch::async,
         [=](){
             fxc::recover_virtual_disk(
-                    image.toStdWString(), volume.toStdWString());
+                image.toStdWString(), volume.toStdWString());
         }));
 }
 
