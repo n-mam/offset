@@ -7,6 +7,7 @@
 #include <npl/npl>
 #include <protocol/ftp>
 
+#include <kmd/um.h>
 #include <fxc/vd/vd>
 #include <fxc/ss/ss>
 #include <fxc/rct/rct>
@@ -228,7 +229,11 @@ auto convertBlockDeviceToVirtualImages(const std::vector<TBackupConfig>& bc, TPr
 }
 
 auto mount_virtual_image(const TMountConfig& mc) {
-    return false;
+    auto km_ctrl_dev = npl::make_file(KM_WIN32_NAME);
+    if (!km_ctrl_dev->is_open()) {
+        return false;
+    }
+    return true;
 }
 
 auto usage(void) {

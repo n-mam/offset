@@ -165,8 +165,7 @@ bool DiskListModel::mountVirtualDisk() {
     mc.m_drive = L'T';
     mc.m_partition = 0;
     mc.m_file = L"C:\\x.vhd";
-    fxc::mount_virtual_image(mc);
-    return true;
+    return fxc::mount_virtual_image(mc);
 }
 
 bool DiskListModel::convertSelectedItemsToVirtualDisks(QString destination) {
